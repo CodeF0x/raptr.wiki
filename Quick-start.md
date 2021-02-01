@@ -151,11 +151,11 @@ Alright, now it's time for our blog to be seen by millions of people every day!
 To get the HTML files of our blog, use the `--publish` command (short: `-p`) of raptr:
 
 ```shell
-raptr --publish
+$ raptr --publish
 ```
 **or**
 ```shell
-raptr -p
+$ raptr -p
 ```
 
 raptr will now require a few seconds to create a complete website with the index page, your blog posts, and all required assets. Once it is done, you will find all files inside the `output` directory of your project directory. 
@@ -163,11 +163,11 @@ raptr will now require a few seconds to create a complete website with the index
 If you want raptr to use a different output directory, for example, your already set-up web server, you can specify the directory where raptr should put the files:
 
 ```shell
-raptr --publish /var/www/html/my-blog
+$ raptr --publish /var/www/html/my-blog
 ```
 **or**
 ```shell
-raptr --p /var/www/html/my-blog
+$ raptr --p /var/www/html/my-blog
 ```
 
 If the target directory does not exist, raptr will attempt to create it and its parent directories.
