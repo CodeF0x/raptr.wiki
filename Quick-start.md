@@ -5,6 +5,10 @@
 * [Adding drafts](#adding-drafts)
 * [Publishing our blog](#publishing-your-blog)
 
+
+***
+
+
 To use raptr, you need two things: a project directory and a theme.
 
 Inside the project directory, you can create and edit drafts, add and manage themes and also configure your installed themes to a certain extend.
