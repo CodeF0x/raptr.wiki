@@ -19,7 +19,7 @@ Cool, now we got us a project!
 ### Adding a theme
 
 The next step is to add a theme. In this case, we use [igor](https://github.com/CodeF0x/igor).
-The easiert method of adding igor to our project is using git:
+The easiest method of adding igor to our project is using git:
 
 ```shell
 $ cd my-awesome-blog
@@ -32,7 +32,7 @@ Now that we created a project directory and added a cool looking theme, it's to 
 To do that, create a file named `config.toml` in the root of your newly created project directory:
 
 ```shell
-touch config.toml
+$ touch config.toml
 ```
 Using the GUI of your operating system or your favorite text editor works too of course. Speaking of which, let's add the theme to our `config.toml` file by adding the `theme` key:
 
@@ -112,7 +112,7 @@ It might look like a lot, but it's pretty straight forward. Let's iterate throug
 * `author_link` can be any valid URL. Maybe it's the author's Instagram? -- you can leave it empty if you want
 * `keywords` are the seo keyword of *this specific post*. They can differ from the keywords of other post or even keywords in `config.toml`
 * `description` is a small summary of what this post is about -- also used for seo
-* `draft` is very important. It tells raptr if it should render this draft. If `draft` is set to `true` like now, raptr won't create a HTML file for this draft. If you are done with writing your post, set `draft` to `false`
+* `draft` is very important. It tells raptr if it should render this draft. If `draft` is set to `true` like now, raptr won't create a HTML file for this draft. If you are done writing your post, set `draft` to `false`
 
 Okay, let's get to the actual post.
 
@@ -170,11 +170,11 @@ raptr --publish /var/www/html/my-blog
 raptr --p /var/www/html/my-blog
 ```
 
-If the target directory does not exist, raptr to attempt to create it and its parent directories.
+If the target directory does not exist, raptr will attempt to create it and its parent directories.
 
 ### Conclusion
 
-You now know everything about the daily usage of raptr. 
+No you know everything about the daily usage of raptr. 
 
 More articles on how to create your own theme and other thrilling topics will be added soon.
 Until that, have fun!
