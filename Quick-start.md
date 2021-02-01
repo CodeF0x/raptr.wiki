@@ -1,4 +1,4 @@
-In order to use raptr, you need two things: a project directory and a theme.
+To use raptr, you need two things: a project directory and a theme.
 
 Inside the project directory, you can create and edit drafts, add and manage themes and also configure your installed themes to a certain extend.
 A theme is how your blog will look once you published it using the publish command, but more on that later.
@@ -39,7 +39,7 @@ Using the GUI of your operating system or your favorite text editor works too of
 ```toml
 theme = "igor"
 ```
-This line will tell raptr to load and parse the igor theme, whose files are located at `themes/igor` inside our project diretory.
+This line will tell raptr to load and parse the igor theme, whose files are located at `themes/igor` inside our project directory.
 
 ### Customizing our blog
 
@@ -47,14 +47,14 @@ To fill our blog (landing page) with life, we need to add some more keys to our 
 
 ```toml
 # seo
-copyright = "" # who ever has copyright on your blog, probably you
+copyright = "" # who ever has a copyright on your blog, probably you
 description = "" # a short description of what readers can expect from your blog
 keywords = [""] # a list of keywords your blog is about
 
 # customization
 index_title = "" # the text that's displayed in the browsers tab
 home_title = "" # a big headline on the index page
-home_sub_title = "" # a smaller sub headline on the index page
+home_sub_title = "" # a smaller sub-headline on the index page
 custom_string_one = "" # this can be whatever you want it to be. maybe tell your readers a little about yourself?
 custom_string_two = "" # maybe your readers also want to know why you started this blog?
 ```
@@ -70,7 +70,7 @@ keywords = ["programming", "music", "gaming"]
 # customization
 index_title = "Welcome to my cyberspace!"
 home_title = "Hi, I'm CodeF0x!"
-home_sub_title = "Software engineer, metalhead and passionate gamer"
+home_sub_title = "Software engineer, metalhead, and passionate gamer"
 custom_string_one = "Because I sometimes have the desire to write some nonsense on the internet, I started this blog!"
 custom_string_two = "I'll be talking about my favorite video games, this one time a CocaCola (TM) bottle exploded right in my bed and more!"
 ```
@@ -110,9 +110,9 @@ It might look like a lot, but it's pretty straight forward. Let's iterate throug
 * `date` is the date you write or finish your post -- you can leave it empty if you want
 * `author` is the author of the post
 * `author_link` can be any valid URL. Maybe it's the author's Instagram? -- you can leave it empty if you want
-* `keywords` are the seo keyword of *this specific post*. They can differ from the keywords of other post or even keywords in `config.toml`
-* `description` is a small summary of what this post is about -- also used for seo
-* `draft` is very important. It tells raptr if it should render this draft. If `draft` is set to `true` like now, raptr won't create a HTML file for this draft. If you are done writing your post, set `draft` to `false`
+* `keywords` are the SEO keyword of *this specific post*. They can differ from the keywords of other post or even keywords in `config.toml`
+* `description` is a small summary of what this post is about -- also used for SEO
+* `draft` is very important. It tells raptr if it should render this draft. If `draft` is set to `true` like now, raptr won't create an HTML file for this draft. If you are done writing your post, set `draft` to `false`
 
 Okay, let's get to the actual post.
 
@@ -137,7 +137,7 @@ draft = true
 Well, it's quite *simple*:
 
 * I wanted something minimal and very fast to set up
-* and I was really bored doring the weekends
+* and I was really bored during the weekends
 
 This leads us to...
 ```
@@ -158,9 +158,9 @@ raptr --publish
 raptr -p
 ```
 
-raptr will now require a few seconds to create a complete website with the index page, your blog posts and all required assets. Once its done, you will find all files inside the `output` directory of your project directory. 
+raptr will now require a few seconds to create a complete website with the index page, your blog posts, and all required assets. Once it is done, you will find all files inside the `output` directory of your project directory. 
 
-If you want raptr to use a different output directory, for example your already set-up webserver, you can specifiy the directory where raptr should put the files:
+If you want raptr to use a different output directory, for example, your already set-up web server, you can specify the directory where raptr should put the files:
 
 ```shell
 raptr --publish /var/www/html/my-blog
@@ -174,7 +174,7 @@ If the target directory does not exist, raptr will attempt to create it and its 
 
 ### Conclusion
 
-No you know everything about the daily usage of raptr. 
+Now you know everything about the daily usage of raptr. 
 
 More articles on how to create your own theme and other thrilling topics will be added soon.
 Until that, have fun!
