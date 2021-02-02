@@ -18,7 +18,7 @@ A theme is how your blog will look once you published it using the publish comma
 
 To start, let's create a new project using the `--new` command (short: `-n`) in your terminal:
 ```shell
-$ raptr --new my-awesome-blog`
+$ raptr --new my-awesome-blog
 ```
 **or**
 ```shell
