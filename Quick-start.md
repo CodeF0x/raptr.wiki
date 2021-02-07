@@ -1,4 +1,4 @@
-⚠️ This tutorial assumes you are working in a Unix environment with raptr added to your path. See [installation](https://github.com/CodeF0x/raptr/wiki/Installation) The tutorial will still work in terms of shown raptr commands, but system commands may differ. It's also recommended to have Git installed.
+⚠️ This tutorial assumes you are working in a Unix environment with raptr added to your path. See [installation](https://github.com/CodeF0x/raptr/wiki/Installation). The tutorial will still work in terms of shown raptr commands, but system commands may differ. It's also recommended to have Git installed.
 
 ### Chapters
 * [Creating a new project](#creating-a-new-project)
