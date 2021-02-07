@@ -1,5 +1,7 @@
-Welcome to the raptr wiki!
+# Welcome to the raptr wiki!
 
-For a quick start, take a look at the [Quick Start section](https://github.com/CodeF0x/raptr/wiki/Quick-start) section.
+Contents:
+* [Install raptr](https://github.com/CodeF0x/raptr/wiki/Installation)
+* [Learn how to use raptr](https://github.com/CodeF0x/raptr/wiki/Quick-start)
 
 More will follow...
