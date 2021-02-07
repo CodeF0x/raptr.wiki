@@ -46,6 +46,8 @@ To do that, create a file named `config.toml` in the root of your newly created 
 ```shell
 $ touch config.toml
 ```
+> `touch` won't work on a Windows system. Use `echo "" > config.toml` instead or create the file via Windows Explorer.
+
 Using the GUI of your operating system or your favorite text editor works too of course. Speaking of which, let's add the theme to our `config.toml` file by adding the `theme` key:
 
 ```toml
