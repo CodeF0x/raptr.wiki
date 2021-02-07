@@ -1,6 +1,11 @@
 ⚠️ Everything on this page regarding Cargo and snapcraft does not work yet!
 
+### Chapters
+
 ### Installing on Linux
+* [Installing on Linux](https://github.com/CodeF0x/raptr/wiki/Installation#installing-on-linux)
+* [Installing on MacOS](https://github.com/CodeF0x/raptr/wiki/Installation#installing-on-macos)
+* [Installing on Windows](https://github.com/CodeF0x/raptr/wiki/Installation#installing-on-windows)
 
 You can install raptr via [snapcraft](https://snapcraft.io):
 ```shell
@@ -48,3 +53,16 @@ Alternatively, download the [pre-built binary](https://github.com/CodeF0x/raptr/
 * click "New" and add the path to the raptr executable to the list
 * click "OK" a few times and confirm
 * enjoy!
+
+### Installing on any other system:
+
+Compile it yourself. You need to have [Rust](https://rust-lang.org) and [Git](https://git-scm.com/) installed on your system:
+
+```shell
+$ git clone https://github.com/CodeF0x/raptr
+$ cd raptr
+$ cargo build --release
+```
+
+The resulting binary will be in the `./target/release` directory.
+
