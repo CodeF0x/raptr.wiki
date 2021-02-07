@@ -1,3 +1,5 @@
+⚠️ This tutorial assumes you are working in a Unix environment. The tutorial will still work in terms of shown raptr commands, but system commands may differ. It's also recommended to have Git installed.
+
 ### Chapters
 * [Creating a new project](#creating-a-new-project)
 * [Adding a theme](#adding-a-theme)
