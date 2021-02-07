@@ -6,6 +6,7 @@
 * [Installing on Linux](https://github.com/CodeF0x/raptr/wiki/Installation#installing-on-linux)
 * [Installing on MacOS](https://github.com/CodeF0x/raptr/wiki/Installation#installing-on-macos)
 * [Installing on Windows](https://github.com/CodeF0x/raptr/wiki/Installation#installing-on-windows)
+* [Installing on any other system](https://github.com/CodeF0x/raptr/wiki/Installation#installing-on-any-other-system)
 
 You can install raptr via [snapcraft](https://snapcraft.io):
 ```shell
