@@ -34,6 +34,7 @@ The easiest method of adding igor to our project is using git:
 
 ```shell
 $ cd my-awesome-blog
+$ git init
 $ git submodule add https://github.com/CodeF0x/igor themes/igor
 ```
 
