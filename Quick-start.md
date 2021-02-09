@@ -109,7 +109,7 @@ When you open the draft file in your favorite text editor, you will notice a non
 ```
 ---
 title = ""
-date = ""
+date = "2021-02-09 21:53:12.862513 +01:00"
 
 # seo
 author = ""
@@ -123,7 +123,7 @@ draft = true
 It might look like a lot, but it's pretty straight forward. Let's iterate through it real quick:
 
 * `title` is, well, the title of your post
-* `date` is the date you write or finish your post -- you can leave it empty if you want
+* `date` is the date you generated the draft. **Do not** change this, unless you now what you are doing!
 * `author` is the author of the post
 * `author_link` can be any valid URL. Maybe it's the author's Instagram? -- you can leave it empty if you want
 * `keywords` are the SEO keyword of *this specific post*. They can differ from the keywords of other post or even keywords in `config.toml`
@@ -138,7 +138,7 @@ For example, your draft file could look like this:
 ```
 ---
 title = "Why I created yet another blogging engine"
-date = "01.02.2021"
+date = "2021-02-09 21:53:12.862513 +01:00"
 
 # seo
 author = "CodeF0x"
