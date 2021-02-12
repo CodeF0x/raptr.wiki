@@ -183,7 +183,7 @@ $ raptr --publish /var/www/html/my-blog
 ```
 **or**
 ```shell
-$ raptr --p /var/www/html/my-blog
+$ raptr -p /var/www/html/my-blog
 ```
 
 If the target directory does not exist, raptr will attempt to create it and its parent directories.
