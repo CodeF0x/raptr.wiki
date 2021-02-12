@@ -57,6 +57,8 @@ theme = "igor"
 ```
 This line will tell raptr to load and parse the igor theme, whose files are located at `themes/igor` inside our project directory.
 
+> ⚠️ It is very important to save your `config.toml` file UTF-8 encoded or raptr can't work with it!
+
 ### Customizing our blog
 
 To fill our blog (landing page) with life, we need to add some more keys to our `config.toml` file:
@@ -159,6 +161,8 @@ This leads us to...
 ```
 
 If you're done editing your draft and you think it's ready for the internet, set `draft` to `false`.
+
+> ⚠️ Don't forget to save all your drafts UTF-8 encoded as well!
 
 ### Publishing your blog
 
