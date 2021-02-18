@@ -1,5 +1,3 @@
-⚠️ Everything on this page regarding snapcraft and pre-built binaries does not work yet!
-
 ### Chapters
 
 * [Installing independently of system](https://github.com/CodeF0x/raptr/wiki/Installation/_edit#installing-independently-of-system)
@@ -23,7 +21,8 @@ $ sudo snap install raptr
 
 ### Installing on MacOS
 
-Download the [pre-built binary](https://github.com/CodeF0x/raptr/releases/latest) and add it to your path.
+Download the [pre-built binary](https://github.com/CodeF0x/raptr/releases/latest) (it has the word "macOS" in its name), rename it to just `raptr`, and add it to your path.
+
 Open the config file of the shell you are using. In this case, bash:
 ```shell
 $ nano ~/.bash_profile
