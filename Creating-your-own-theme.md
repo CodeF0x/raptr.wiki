@@ -1,3 +1,5 @@
+# This tutorial is still work in progress
+
 # Requirements
 
 You should know basic HTML, CSS, and a little of the <a href="https://tera.netlify.app/">Tera templating language</a>.
