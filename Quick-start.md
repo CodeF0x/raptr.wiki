@@ -109,7 +109,7 @@ You now have a draft file named `hello-world.md` in the `drafts` directory insid
 
 When you open the draft file in your favorite text editor, you will notice a non-markdown text block like this:
 ```
----
++++
 title = ""
 date = "2021-02-09 21:53:12.862513 +01:00"
 
@@ -119,7 +119,7 @@ author_link = ""
 keywords = []
 description = ""
 draft = true
----
++++
 ```
 
 It might look like a lot, but it's pretty straight forward. Let's iterate through it real quick:
@@ -134,11 +134,11 @@ It might look like a lot, but it's pretty straight forward. Let's iterate throug
 
 Okay, let's get to the actual post.
 
-Simply write your markdown **below** the dashes (`---`) and tell the world what's on your mind! 
+Simply write your markdown **below** the pluses (`+++`) and tell the world what's on your mind! 
 For example, your draft file could look like this:
 
 ```
----
++++
 title = "Why I created yet another blogging engine"
 date = "2021-02-09 21:53:12.862513 +01:00"
 
@@ -148,7 +148,7 @@ author_link = "https://codef0x.dev"
 keywords = ["rust", "blogging"]
 description = "In this post, I'll explain in depth why I think the world needs a new blogging engine."
 draft = true
----
++++
 
 # Why I created yet another blogging engine
 
